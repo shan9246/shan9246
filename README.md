@@ -1,11 +1,4 @@
-<!-- ===================== -->
-<!--  GitHub Profile README -->
-<!-- ===================== -->
 
-<div align="center">
-
-<!-- 🔹 Custom Icon / Logo -->
-<img src="icon.png" width="120" alt="Profile Icon"/>
 
 # 👋 Hi, I'm Shantanu Sharma
 
